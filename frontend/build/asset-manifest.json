@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.92c8d4eb.css",
+    "main.js": "/static/js/main.5766a805.js",
+    "static/media/call-center-hero.png": "/static/media/call-center-hero.0fee453ad8f94aa8fc96.png",
+    "index.html": "/index.html",
+    "main.92c8d4eb.css.map": "/static/css/main.92c8d4eb.css.map",
+    "main.5766a805.js.map": "/static/js/main.5766a805.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.92c8d4eb.css",
+    "static/js/main.5766a805.js"
+  ]
+}
